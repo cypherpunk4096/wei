@@ -34,7 +34,8 @@ price(ONE LUV) = WETH reserve ÷ LUV reserve
 The price is carried to **all 18 decimals** because **1 × 10¹⁸ atomic units is the entire mint
 of one whole unit** — 1 ETH *is* 10¹⁸ wei, 1 LUV *is* 10¹⁸ LUV-wei — so 18 decimal places of
 wei is exact down to the last atomic unit; anything shorter is a display choice, never a stored
-one. Read the other way: **1 wei = exactly 10,929,392,619,695,487 LUV-wei**.
+one. Read the other way: **1 wei = 10,929,392,619,695,487 LUV-wei** (truncated to the atomic
+unit — the exact quotient carries a .3888… tail and does not terminate).
 
 ---
 
